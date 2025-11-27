@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+requests
+qdrant-client
+sentence-transformers
+python-multipart
+pydantic
